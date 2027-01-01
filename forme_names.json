@@ -1,0 +1,2303 @@
+{
+  "schema": "GM_NAMES_V1",
+  "entries": {
+    "FIN:PLAYER:FIN:60962764": {
+      "league": "FIN",
+      "name": "Christoffer Forsberg",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60904682": {
+      "league": "FIN",
+      "name": "Hampus Falk",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:22333124": {
+      "league": "FIN",
+      "name": "Jori Lehterä",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40050364": {
+      "league": "FIN",
+      "name": "Joonas Paqvalin",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:100026105": {
+      "league": "FIN",
+      "name": "Patrik Carlsson",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40117195": {
+      "league": "FIN",
+      "name": "Verneri Arkko",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30707373": {
+      "league": "FIN",
+      "name": "Miro Väänänen",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30793837": {
+      "league": "FIN",
+      "name": "Elias Vilén",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60952605": {
+      "league": "FIN",
+      "name": "Alex Ciernik",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40121233": {
+      "league": "FIN",
+      "name": "Onni Käyhkö",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60807848": {
+      "league": "FIN",
+      "name": "Johannes Johannesen",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33464927": {
+      "league": "FIN",
+      "name": "Kim Nieminen",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40057004": {
+      "league": "FIN",
+      "name": "Daniel Nieminen",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:25567120": {
+      "league": "FIN",
+      "name": "Otto Somppi",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32754065": {
+      "league": "FIN",
+      "name": "Konsta Hirvonen",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40097567": {
+      "league": "FIN",
+      "name": "Hannes Tiainen",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60986872": {
+      "league": "FIN",
+      "name": "Lucas Edmonds",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40188462": {
+      "league": "FIN",
+      "name": "Ossi Sippola",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30001778": {
+      "league": "FIN",
+      "name": "Santeri Hartikainen",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32576625": {
+      "league": "FIN",
+      "name": "Jesse Seppälä",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33420204": {
+      "league": "FIN",
+      "name": "Kasper Lundell",
+      "game": "FIN:GAME:FIN:2026:19",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6805": {
+      "league": "SWE",
+      "name": "Casper Juustovaara",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2752": {
+      "league": "SWE",
+      "name": "Lucas Carlsson",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6884": {
+      "league": "SWE",
+      "name": "Theo Stockselius",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6618": {
+      "league": "SWE",
+      "name": "Liam Pettersson",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6362": {
+      "league": "SWE",
+      "name": "Oliwer Sjöström",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6441": {
+      "league": "SWE",
+      "name": "Markus Nurmi",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4190": {
+      "league": "SWE",
+      "name": "Nils Åman",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7005": {
+      "league": "SWE",
+      "name": "David Lövgren",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1137": {
+      "league": "SWE",
+      "name": "Jacob Josefson",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6719": {
+      "league": "SWE",
+      "name": "William Håkansson",
+      "game": "SWE:GAME:SWE:vvv334lwlo",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32766066": {
+      "league": "FIN",
+      "name": "Jesse Liuksiala",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:24319557": {
+      "league": "FIN",
+      "name": "Saku Forsblom",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29948651": {
+      "league": "FIN",
+      "name": "Nuutti Viitasalo",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:22510552": {
+      "league": "FIN",
+      "name": "Oskari Manninen",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30356928": {
+      "league": "FIN",
+      "name": "Santeri Virtanen",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60619008": {
+      "league": "FIN",
+      "name": "Miks Tumanovs",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61074400": {
+      "league": "FIN",
+      "name": "Max Krogdahl",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33706012": {
+      "league": "FIN",
+      "name": "Kristo Pitkänen",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32576829": {
+      "league": "FIN",
+      "name": "Lenni Hämäläinen",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:25506929": {
+      "league": "FIN",
+      "name": "Teemu Turunen",
+      "game": "FIN:GAME:FIN:2027:2701289",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6915": {
+      "league": "SWE",
+      "name": "Nils Bartholdsson",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6841": {
+      "league": "SWE",
+      "name": "Tinus Luc Koblar",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6711": {
+      "league": "SWE",
+      "name": "Max Westergård",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6751": {
+      "league": "SWE",
+      "name": "Mark Friedman",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3012": {
+      "league": "SWE",
+      "name": "Linus Sandin",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6957": {
+      "league": "SWE",
+      "name": "Bosse Meijer",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1639": {
+      "league": "SWE",
+      "name": "Erik Thorell",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3910": {
+      "league": "SWE",
+      "name": "Filip Hasa",
+      "game": "SWE:GAME:SWE:nrmohm5jbq",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61073286": {
+      "league": "FIN",
+      "name": "Lukas Pilö",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61068162": {
+      "league": "FIN",
+      "name": "Andrej Kukuca",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33494007": {
+      "league": "FIN",
+      "name": "Valtteri Piironen",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40114901": {
+      "league": "FIN",
+      "name": "Atte Joki",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40432388": {
+      "league": "FIN",
+      "name": "Anttoni Uronen",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61073594": {
+      "league": "FIN",
+      "name": "Connor Maceachern",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40432390": {
+      "league": "FIN",
+      "name": "Eelis Uronen",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33254027": {
+      "league": "FIN",
+      "name": "Vili Alitalo",
+      "game": "FIN:GAME:FIN:2027:2701284",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6249": {
+      "league": "SWE",
+      "name": "Hugo Pettersson",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1104": {
+      "league": "SWE",
+      "name": "Mattias Tedenby",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6454": {
+      "league": "SWE",
+      "name": "Max Martin",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6909": {
+      "league": "SWE",
+      "name": "Malte Gustafsson",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3969": {
+      "league": "SWE",
+      "name": "Rasmus Rissanen",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2660": {
+      "league": "SWE",
+      "name": "Markus Ljungh",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2828": {
+      "league": "SWE",
+      "name": "Hampus Eriksson",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6662": {
+      "league": "SWE",
+      "name": "Karl Annborn",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2369": {
+      "league": "SWE",
+      "name": "Niklas Hansson",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6437": {
+      "league": "SWE",
+      "name": "Joona Luoto",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3263": {
+      "league": "SWE",
+      "name": "Oskar Stål-Lyrenäs",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6153": {
+      "league": "SWE",
+      "name": "Eskild Bakke Olsen",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5871": {
+      "league": "SWE",
+      "name": "Nick Shore",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4772": {
+      "league": "SWE",
+      "name": "Oliver Johansson",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6800": {
+      "league": "SWE",
+      "name": "Loke Krantz",
+      "game": "SWE:GAME:SWE:jr57e4xbyb",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:31578145": {
+      "league": "FIN",
+      "name": "Juuso Mäenpää",
+      "game": "FIN:GAME:FIN:2027:2701322",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60671583": {
+      "league": "FIN",
+      "name": "Anton Karlsson",
+      "game": "FIN:GAME:FIN:2027:2701322",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32378409": {
+      "league": "FIN",
+      "name": "Ossi-Petteri Jaakola",
+      "game": "FIN:GAME:FIN:2027:2701322",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40132448": {
+      "league": "FIN",
+      "name": "Jesper Kotajärvi",
+      "game": "FIN:GAME:FIN:2027:2701322",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34601572": {
+      "league": "FIN",
+      "name": "Jiri Pärssinen",
+      "game": "FIN:GAME:FIN:2027:2701322",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34397653": {
+      "league": "FIN",
+      "name": "Niilo Romppanen",
+      "game": "FIN:GAME:FIN:2027:2701322",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:25042564": {
+      "league": "FIN",
+      "name": "Arttu Pelli",
+      "game": "FIN:GAME:FIN:2027:2701322",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32558931": {
+      "league": "FIN",
+      "name": "Tuukka Tieksola",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34498264": {
+      "league": "FIN",
+      "name": "Janne Peltonen",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:28262723": {
+      "league": "FIN",
+      "name": "Patrik Virta",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40032907": {
+      "league": "FIN",
+      "name": "Sebastian Soini",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32780178": {
+      "league": "FIN",
+      "name": "Matias Mäntykivi",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:31762087": {
+      "league": "FIN",
+      "name": "Aku Räty",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32915134": {
+      "league": "FIN",
+      "name": "Aleksi Antti-Roiko",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33447724": {
+      "league": "FIN",
+      "name": "Eemil Laurell",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60545126": {
+      "league": "FIN",
+      "name": "Simon Johansson",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29061253": {
+      "league": "FIN",
+      "name": "Joel Kerkkänen",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60855338": {
+      "league": "FIN",
+      "name": "Radek Kucerik",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60859863": {
+      "league": "FIN",
+      "name": "Paul Mottard",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60899622": {
+      "league": "FIN",
+      "name": "Lukas Svejkovsky",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33641009": {
+      "league": "FIN",
+      "name": "Olli Nikupeteri",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60751845": {
+      "league": "FIN",
+      "name": "Ben Tardif",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60903437": {
+      "league": "FIN",
+      "name": "Marcus Björk",
+      "game": "FIN:GAME:FIN:2026:73",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:23806498": {
+      "league": "FIN",
+      "name": "Elmeri Eronen",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30482177": {
+      "league": "FIN",
+      "name": "Tobias Winberg",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:22709389": {
+      "league": "FIN",
+      "name": "Petteri Nikkilä",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:23029644": {
+      "league": "FIN",
+      "name": "Teemu Rautiainen",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34394517": {
+      "league": "FIN",
+      "name": "Roni Jokinen",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40049925": {
+      "league": "FIN",
+      "name": "Santeri Huovila",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32919839": {
+      "league": "FIN",
+      "name": "Axel Skinnari",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60915971": {
+      "league": "FIN",
+      "name": "Thomas Caron",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40036086": {
+      "league": "FIN",
+      "name": "Markus Loponen",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34320235": {
+      "league": "FIN",
+      "name": "Jesse Kiiskinen",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40074865": {
+      "league": "FIN",
+      "name": "Elias Huttu",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60984207": {
+      "league": "FIN",
+      "name": "Cameron Wright",
+      "game": "FIN:GAME:FIN:2026:365",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6998": {
+      "league": "SWE",
+      "name": "Måns Gudmundsson",
+      "game": "SWE:GAME:SWE:n1q49f6c5j",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6550": {
+      "league": "SWE",
+      "name": "Eddie Genborg",
+      "game": "SWE:GAME:SWE:n1q49f6c5j",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7117": {
+      "league": "SWE",
+      "name": "Linus Loob Trygg",
+      "game": "SWE:GAME:SWE:n1q49f6c5j",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6791": {
+      "league": "SWE",
+      "name": "Mikkel Eriksen",
+      "game": "SWE:GAME:SWE:n1q49f6c5j",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6366": {
+      "league": "SWE",
+      "name": "Wilhelm Hallquisth",
+      "game": "SWE:GAME:SWE:n1q49f6c5j",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40129460": {
+      "league": "FIN",
+      "name": "Eerik Wallenius",
+      "game": "FIN:GAME:FIN:2027:2701384",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:22800958": {
+      "league": "FIN",
+      "name": "Olli Palola",
+      "game": "FIN:GAME:FIN:2027:2701384",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40026552": {
+      "league": "FIN",
+      "name": "Niklas Jussila",
+      "game": "FIN:GAME:FIN:2027:2701384",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40037695": {
+      "league": "FIN",
+      "name": "Veikka Fagerström",
+      "game": "FIN:GAME:FIN:2027:2701384",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:24779032": {
+      "league": "FIN",
+      "name": "Jaakko Lantta",
+      "game": "FIN:GAME:FIN:2027:2701384",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6933": {
+      "league": "SWE",
+      "name": "Ola Palme",
+      "game": "SWE:GAME:SWE:pqcc7xg1m4",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2102": {
+      "league": "SWE",
+      "name": "Jonathan Johnson",
+      "game": "SWE:GAME:SWE:pqcc7xg1m4",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6594": {
+      "league": "SWE",
+      "name": "Morgan Anderberg",
+      "game": "SWE:GAME:SWE:pqcc7xg1m4",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7122": {
+      "league": "SWE",
+      "name": "Olle Lundström",
+      "game": "SWE:GAME:SWE:pqcc7xg1m4",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4535": {
+      "league": "SWE",
+      "name": "Pontus Johansson",
+      "game": "SWE:GAME:SWE:pqcc7xg1m4",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33562230": {
+      "league": "FIN",
+      "name": "Oiva Keskinen",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:24501132": {
+      "league": "FIN",
+      "name": "Jyrki Jokipakka",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60854853": {
+      "league": "FIN",
+      "name": "Daniel Brickley",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40101227": {
+      "league": "FIN",
+      "name": "Juho Piiparinen",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:31854445": {
+      "league": "FIN",
+      "name": "Kristian Tanus",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40200601": {
+      "league": "FIN",
+      "name": "Lasse Boelius",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:25454518": {
+      "league": "FIN",
+      "name": "Roope Talaja",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60963320": {
+      "league": "FIN",
+      "name": "Emil Sylvegård",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40036186": {
+      "league": "FIN",
+      "name": "Otso Ylitalo",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33583439": {
+      "league": "FIN",
+      "name": "Emil Järventie",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60960746": {
+      "league": "FIN",
+      "name": "Oskar Nilsson",
+      "game": "FIN:GAME:FIN:2026:99",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40077933": {
+      "league": "FIN",
+      "name": "Joonas Eronen",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60456415": {
+      "league": "FIN",
+      "name": "Bogdans Hodass",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:22240990": {
+      "league": "FIN",
+      "name": "Aleksi Laakso",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34373431": {
+      "league": "FIN",
+      "name": "Oskari Remes",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34334797": {
+      "league": "FIN",
+      "name": "Verner Valojärvi",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40197203": {
+      "league": "FIN",
+      "name": "Joel Heiskanen",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60962294": {
+      "league": "FIN",
+      "name": "John Stevens",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:22077464": {
+      "league": "FIN",
+      "name": "Leo Komarov",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29782985": {
+      "league": "FIN",
+      "name": "Niklas Peltomäki",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40049111": {
+      "league": "FIN",
+      "name": "Rasmus Baggström",
+      "game": "FIN:GAME:FIN:2026:477",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40201836": {
+      "league": "FIN",
+      "name": "Alvar Soisalo",
+      "game": "FIN:GAME:FIN:2027:2701428",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:23966862": {
+      "league": "FIN",
+      "name": "Petteri Lindbohm",
+      "game": "FIN:GAME:FIN:2027:2701428",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29028513": {
+      "league": "FIN",
+      "name": "Joona Ikonen",
+      "game": "FIN:GAME:FIN:2027:2701428",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61092600": {
+      "league": "FIN",
+      "name": "Gabriel Chicoine",
+      "game": "FIN:GAME:FIN:2027:2701428",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2947": {
+      "league": "SWE",
+      "name": "Linus Weissbach",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4565": {
+      "league": "SWE",
+      "name": "Theodor Niederbach",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5915": {
+      "league": "SWE",
+      "name": "Noah Dower Nilsson",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6445": {
+      "league": "SWE",
+      "name": "Joona Ikonen",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2429": {
+      "league": "SWE",
+      "name": "Tom Nilsson",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6433": {
+      "league": "SWE",
+      "name": "Arttu Ruotsalainen",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6587": {
+      "league": "SWE",
+      "name": "Måns Toresson",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6923": {
+      "league": "SWE",
+      "name": "Elia Pedrotti",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6901": {
+      "league": "SWE",
+      "name": "Kalle Hemström",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6432": {
+      "league": "SWE",
+      "name": "Dominik Egli",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5639": {
+      "league": "SWE",
+      "name": "Jere Innala",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4674": {
+      "league": "SWE",
+      "name": "Martin Schreiber",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4061": {
+      "league": "SWE",
+      "name": "Linus Öberg",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2852": {
+      "league": "SWE",
+      "name": "Johan Ivarsson",
+      "game": "SWE:GAME:SWE:ywn2zes8xa",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6595": {
+      "league": "SWE",
+      "name": "Milton Gästrin",
+      "game": "SWE:GAME:SWE:k5h4n84mim",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6616": {
+      "league": "SWE",
+      "name": "Gustav Hillström",
+      "game": "SWE:GAME:SWE:k5h4n84mim",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6908": {
+      "league": "SWE",
+      "name": "Axel Elofsson",
+      "game": "SWE:GAME:SWE:k5h4n84mim",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61117218": {
+      "league": "FIN",
+      "name": "Kyle Crnkovic",
+      "game": "FIN:GAME:FIN:2027:2701431",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34471692": {
+      "league": "FIN",
+      "name": "Tuukka Korkiakoski",
+      "game": "FIN:GAME:FIN:2027:2701431",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40399288": {
+      "league": "FIN",
+      "name": "Roni Kuukasjärvi",
+      "game": "FIN:GAME:FIN:2027:2701431",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6121": {
+      "league": "SWE",
+      "name": "Sampo Ranta",
+      "game": "SWE:GAME:SWE:m0jymzp5c5",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6934": {
+      "league": "SWE",
+      "name": "Alexander Command",
+      "game": "SWE:GAME:SWE:m0jymzp5c5",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7010": {
+      "league": "SWE",
+      "name": "Tristen Robins",
+      "game": "SWE:GAME:SWE:m0jymzp5c5",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2726": {
+      "league": "SWE",
+      "name": "Einar Emanuelsson",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6748": {
+      "league": "SWE",
+      "name": "Teemu Turunen",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6350": {
+      "league": "SWE",
+      "name": "Melvin Fernström",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6747": {
+      "league": "SWE",
+      "name": "Sean Malone",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6439": {
+      "league": "SWE",
+      "name": "Eetu Koivistoinen",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6365": {
+      "league": "SWE",
+      "name": "Jakob Ihs-Wozniak",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2762": {
+      "league": "SWE",
+      "name": "Pontus Själin",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6452": {
+      "league": "SWE",
+      "name": "Peetro Seppälä",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4519": {
+      "league": "SWE",
+      "name": "Juuso Vainio",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6744": {
+      "league": "SWE",
+      "name": "Heikki Liedes",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6111": {
+      "league": "SWE",
+      "name": "Frédéric Allard",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6047": {
+      "league": "SWE",
+      "name": "Noah Steen",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6612": {
+      "league": "SWE",
+      "name": "Theodor Hallquisth",
+      "game": "SWE:GAME:SWE:aeh36kr7db",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60348447": {
+      "league": "FIN",
+      "name": "Pathrik Westerholm",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60675410": {
+      "league": "FIN",
+      "name": "Antoine Morand",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:100026177": {
+      "league": "FIN",
+      "name": "Teemu Kivihalme",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33517816": {
+      "league": "FIN",
+      "name": "Samu Bau",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:31165561": {
+      "league": "FIN",
+      "name": "Otto Kivenmäki",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60808078": {
+      "league": "FIN",
+      "name": "Steven Jandric",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60848600": {
+      "league": "FIN",
+      "name": "Alex Peters",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60904060": {
+      "league": "FIN",
+      "name": "Eric Gelinas",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60348448": {
+      "league": "FIN",
+      "name": "Ponthus Westerholm",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32764000": {
+      "league": "FIN",
+      "name": "Onni Korkka",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60667806": {
+      "league": "FIN",
+      "name": "Petr Vechet",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40038974": {
+      "league": "FIN",
+      "name": "Vili Pulakka",
+      "game": "FIN:GAME:FIN:2026:249",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4594": {
+      "league": "SWE",
+      "name": "Ludvig Larsson",
+      "game": "SWE:GAME:SWE:e4wi4di2tx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3947": {
+      "league": "SWE",
+      "name": "Leon Bristedt",
+      "game": "SWE:GAME:SWE:e4wi4di2tx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6578": {
+      "league": "SWE",
+      "name": "Gregor Biber",
+      "game": "SWE:GAME:SWE:e4wi4di2tx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4700": {
+      "league": "SWE",
+      "name": "Linus Sjödin",
+      "game": "SWE:GAME:SWE:e4wi4di2tx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5835": {
+      "league": "SWE",
+      "name": "Felix Nilsson",
+      "game": "SWE:GAME:SWE:e4wi4di2tx",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61019966": {
+      "league": "FIN",
+      "name": "Andrew Vanderbeck",
+      "game": "FIN:GAME:FIN:2026:258",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40087955": {
+      "league": "FIN",
+      "name": "Eemeli Heinilä",
+      "game": "FIN:GAME:FIN:2026:258",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40053029": {
+      "league": "FIN",
+      "name": "Eerik Kolehmainen",
+      "game": "FIN:GAME:FIN:2026:258",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33684419": {
+      "league": "FIN",
+      "name": "Valtteri Nurmi",
+      "game": "FIN:GAME:FIN:2026:258",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60960737": {
+      "league": "FIN",
+      "name": "William Worge Kreu",
+      "game": "FIN:GAME:FIN:2026:215",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40080180": {
+      "league": "FIN",
+      "name": "Natan Gashaw Teshome",
+      "game": "FIN:GAME:FIN:2026:215",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60585467": {
+      "league": "FIN",
+      "name": "Alberts Smits",
+      "game": "FIN:GAME:FIN:2026:215",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40008430": {
+      "league": "FIN",
+      "name": "Veeti Moilanen",
+      "game": "FIN:GAME:FIN:2026:215",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7170": {
+      "league": "SWE",
+      "name": "Gustav Stunz",
+      "game": "SWE:GAME:SWE:lgr7qwe0nx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7169": {
+      "league": "SWE",
+      "name": "Oliver Höglund",
+      "game": "SWE:GAME:SWE:lgr7qwe0nx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5023": {
+      "league": "SWE",
+      "name": "Jakob Norén",
+      "game": "SWE:GAME:SWE:ap2jc3o2qs",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3226": {
+      "league": "SWE",
+      "name": "Tim Söderlund",
+      "game": "SWE:GAME:SWE:ap2jc3o2qs",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40174123": {
+      "league": "FIN",
+      "name": "Lenni Kokkonen",
+      "game": "FIN:GAME:FIN:2027:2701434",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33076328": {
+      "league": "FIN",
+      "name": "Christoffer Sedoff",
+      "game": "FIN:GAME:FIN:2027:2701434",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7144": {
+      "league": "SWE",
+      "name": "Oliver Green",
+      "game": "SWE:GAME:SWE:g457erdhfx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7149": {
+      "league": "SWE",
+      "name": "Arvid Stolt",
+      "game": "SWE:GAME:SWE:g457erdhfx",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5808": {
+      "league": "SWE",
+      "name": "Joonas Lyytinen",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6608": {
+      "league": "SWE",
+      "name": "Dennis Altörn",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6346": {
+      "league": "SWE",
+      "name": "Adrian Thun-Hansson",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1801": {
+      "league": "SWE",
+      "name": "Jeremy Boyce-Rotevall",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3819": {
+      "league": "SWE",
+      "name": "Marcus Karlberg",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4536": {
+      "league": "SWE",
+      "name": "Matt Caito",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3090": {
+      "league": "SWE",
+      "name": "Kalle Östman",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2397": {
+      "league": "SWE",
+      "name": "Emil Pettersson",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6002": {
+      "league": "SWE",
+      "name": "Anton Lundmark",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2922": {
+      "league": "SWE",
+      "name": "Jonathan Dahlén",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4556": {
+      "league": "SWE",
+      "name": "Wiktor Nilsson",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5729": {
+      "league": "SWE",
+      "name": "Ludvig Levinsson",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6461": {
+      "league": "SWE",
+      "name": "Nolan Stevens",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5625": {
+      "league": "SWE",
+      "name": "Anton Johansson",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4701": {
+      "league": "SWE",
+      "name": "Arvid Eljas",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3867": {
+      "league": "SWE",
+      "name": "Lukas Pilö",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4375": {
+      "league": "SWE",
+      "name": "Alexander Lundqvist",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3227": {
+      "league": "SWE",
+      "name": "Linus Nässén",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5031": {
+      "league": "SWE",
+      "name": "Olle Strandell",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2749": {
+      "league": "SWE",
+      "name": "Oskar Lang",
+      "game": "SWE:GAME:SWE:jzsl6c8tqn",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6336": {
+      "league": "SWE",
+      "name": "Noel Fransén",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6754": {
+      "league": "SWE",
+      "name": "Luke Philp",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6898": {
+      "league": "SWE",
+      "name": "Joe Wahlund",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:214": {
+      "league": "SWE",
+      "name": "Nicklas Bäckström",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6674": {
+      "league": "SWE",
+      "name": "Leo Sundqvist",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2426": {
+      "league": "SWE",
+      "name": "Greg Scott",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6633": {
+      "league": "SWE",
+      "name": "Luke Witkowski",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6763": {
+      "league": "SWE",
+      "name": "Michal Kempny",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4388": {
+      "league": "SWE",
+      "name": "Tyler Vesel",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5654": {
+      "league": "SWE",
+      "name": "Jack Kopacka",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6127": {
+      "league": "SWE",
+      "name": "David Tomasek",
+      "game": "SWE:GAME:SWE:njeh4kki69",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61014435": {
+      "league": "FIN",
+      "name": "Sean Josling",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29885743": {
+      "league": "FIN",
+      "name": "Kristian Vesalainen",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29446865": {
+      "league": "FIN",
+      "name": "Joose Antonen",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40394023": {
+      "league": "FIN",
+      "name": "Frans Karjalahti",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61010046": {
+      "league": "FIN",
+      "name": "Jakob Ragnarsson",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40107055": {
+      "league": "FIN",
+      "name": "Viljami Savolainen",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61016180": {
+      "league": "FIN",
+      "name": "Tristan Ashbrook",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60751920": {
+      "league": "FIN",
+      "name": "Petr Kodytek",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30670073": {
+      "league": "FIN",
+      "name": "Lauri Sertti",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60273649": {
+      "league": "FIN",
+      "name": "Viljo Kähkönen",
+      "game": "FIN:GAME:FIN:2026:241",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4127": {
+      "league": "SWE",
+      "name": "Arvid Costmar",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4750": {
+      "league": "SWE",
+      "name": "Joey LaLeggia",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6935": {
+      "league": "SWE",
+      "name": "Edwin Annerstedt",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6738": {
+      "league": "SWE",
+      "name": "Valtteri Pulli",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1823": {
+      "league": "SWE",
+      "name": "Ludvig Rensfeldt",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3809": {
+      "league": "SWE",
+      "name": "William Wiå",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1379": {
+      "league": "SWE",
+      "name": "Daniel Brodin",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4522": {
+      "league": "SWE",
+      "name": "Oula Palve",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6939": {
+      "league": "SWE",
+      "name": "Marcus Nordmark",
+      "game": "SWE:GAME:SWE:ulg06vdrss",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40066932": {
+      "league": "FIN",
+      "name": "Totte Pulli",
+      "game": "FIN:GAME:FIN:2026:292",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40239519": {
+      "league": "FIN",
+      "name": "Aapo Katavisto",
+      "game": "FIN:GAME:FIN:2026:292",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60861295": {
+      "league": "FIN",
+      "name": "Peter Quenneville",
+      "game": "FIN:GAME:FIN:2026:292",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40182346": {
+      "league": "FIN",
+      "name": "Joakim Hirschovits-Gerz",
+      "game": "FIN:GAME:FIN:2026:292",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40037852": {
+      "league": "FIN",
+      "name": "Atte Heinänen",
+      "game": "FIN:GAME:FIN:2026:292",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:31252775": {
+      "league": "FIN",
+      "name": "Samuli Aaltonen",
+      "game": "FIN:GAME:FIN:2026:292",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40037465": {
+      "league": "FIN",
+      "name": "Akseli Ketonen",
+      "game": "FIN:GAME:FIN:2026:292",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34400867": {
+      "league": "FIN",
+      "name": "Santeri Elo",
+      "game": "FIN:GAME:FIN:2026:80",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29948541": {
+      "league": "FIN",
+      "name": "Tarmo Reunanen",
+      "game": "FIN:GAME:FIN:2026:80",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40141123": {
+      "league": "FIN",
+      "name": "Pyry Vilhunen",
+      "game": "FIN:GAME:FIN:2026:80",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60860213": {
+      "league": "FIN",
+      "name": "Kim Johansson",
+      "game": "FIN:GAME:FIN:2026:80",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30969140": {
+      "league": "FIN",
+      "name": "Leevi Teissala",
+      "game": "FIN:GAME:FIN:2026:80",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32306811": {
+      "league": "FIN",
+      "name": "Severi Immonen",
+      "game": "FIN:GAME:FIN:2026:80",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60953551": {
+      "league": "FIN",
+      "name": "Victor Sjöholm",
+      "game": "FIN:GAME:FIN:2026:80",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6348": {
+      "league": "SWE",
+      "name": "Leo Sundqvist",
+      "game": "SWE:GAME:SWE:aio3ph6j0x",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40246968": {
+      "league": "FIN",
+      "name": "Oskari Kuusisto",
+      "game": "FIN:GAME:FIN:2027:2701498",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40210740": {
+      "league": "FIN",
+      "name": "Ville Väärälä",
+      "game": "FIN:GAME:FIN:2027:2701463",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40058181": {
+      "league": "FIN",
+      "name": "Olli Eloranta",
+      "game": "FIN:GAME:FIN:2027:2701427",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7152": {
+      "league": "SWE",
+      "name": "Edwin Lundqvist",
+      "game": "SWE:GAME:SWE:fqfzcjooa4",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60943987": {
+      "league": "FIN",
+      "name": "Vojtech Hora",
+      "game": "FIN:GAME:FIN:2027:2701422",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7112": {
+      "league": "SWE",
+      "name": "Tom Bjurman",
+      "game": "SWE:GAME:SWE:te9og9kvst",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34528794": {
+      "league": "FIN",
+      "name": "Aarno Erholtz",
+      "game": "FIN:GAME:FIN:2027:2701392",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40267391": {
+      "league": "FIN",
+      "name": "Eetu Räisänen",
+      "game": "FIN:GAME:FIN:2027:2701380",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40457305": {
+      "league": "FIN",
+      "name": "Maxim Saarimäki",
+      "game": "FIN:GAME:FIN:2027:2701378",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32470776": {
+      "league": "FIN",
+      "name": "Rasmus Lahnaviik",
+      "game": "FIN:GAME:FIN:2027:2701334",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61073579": {
+      "league": "FIN",
+      "name": "Gabriel Nitz",
+      "game": "FIN:GAME:FIN:2027:2701291",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61073933": {
+      "league": "FIN",
+      "name": "Kalle Östman",
+      "game": "FIN:GAME:FIN:2027:2701286",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33410463": {
+      "league": "FIN",
+      "name": "Elias Mourujärvi",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40130177": {
+      "league": "FIN",
+      "name": "Eetu Koivunen",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60994994": {
+      "league": "FIN",
+      "name": "Brad Hunt",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30628504": {
+      "league": "FIN",
+      "name": "Miika Tiihonen",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:21819267": {
+      "league": "FIN",
+      "name": "Julius Junttila",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40211771": {
+      "league": "FIN",
+      "name": "Tim Ekman",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40046583": {
+      "league": "FIN",
+      "name": "Dan Harkimo",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30754342": {
+      "league": "FIN",
+      "name": "Aatu Aarnio",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40130176": {
+      "league": "FIN",
+      "name": "Waltteri Koivunen",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29935318": {
+      "league": "FIN",
+      "name": "Ville Immonen",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60851705": {
+      "league": "FIN",
+      "name": "Samuel Jonsson",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:24421720": {
+      "league": "FIN",
+      "name": "Valtteri Hietanen",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60661000": {
+      "league": "FIN",
+      "name": "Bruno Petrovics",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40038518": {
+      "league": "FIN",
+      "name": "Oskari Hult",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:21494006": {
+      "league": "FIN",
+      "name": "Jani Hakanpää",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40037700": {
+      "league": "FIN",
+      "name": "Oliver Hult",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60454974": {
+      "league": "FIN",
+      "name": "Sebastian Stålberg",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60955694": {
+      "league": "FIN",
+      "name": "Thierry Andrey",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33250393": {
+      "league": "FIN",
+      "name": "Viljami Juusola",
+      "game": "FIN:GAME:FIN:2026:479",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4942": {
+      "league": "SWE",
+      "name": "Max Krogdahl",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1092": {
+      "league": "SWE",
+      "name": "Martin Lundberg",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6355": {
+      "league": "SWE",
+      "name": "Victor Eklund",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2442": {
+      "league": "SWE",
+      "name": "Lars Bryggman",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6347": {
+      "league": "SWE",
+      "name": "Anton Frondell",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:945": {
+      "league": "SWE",
+      "name": "Linus Klasen",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2536": {
+      "league": "SWE",
+      "name": "Oliver Kylington",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7001": {
+      "league": "SWE",
+      "name": "Arvid Drott",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3942": {
+      "league": "SWE",
+      "name": "Samuel Solem",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:7000": {
+      "league": "SWE",
+      "name": "Fred Nord",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6692": {
+      "league": "SWE",
+      "name": "Viggo Björck",
+      "game": "SWE:GAME:SWE:mli4rkpepf",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2470": {
+      "league": "SWE",
+      "name": "Jon Knuts",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2436": {
+      "league": "SWE",
+      "name": "Erik Andersson",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6451": {
+      "league": "SWE",
+      "name": "Félix Robert",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5551": {
+      "league": "SWE",
+      "name": "Fred Nilsson",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6162": {
+      "league": "SWE",
+      "name": "Elias Rosén",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6281": {
+      "league": "SWE",
+      "name": "Ville Svensson",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6878": {
+      "league": "SWE",
+      "name": "Rocky Langvardt",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:1646": {
+      "league": "SWE",
+      "name": "Petter Granberg",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6506": {
+      "league": "SWE",
+      "name": "Leo Sahlin Wallenius",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6652": {
+      "league": "SWE",
+      "name": "Zaki Crookes",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6757": {
+      "league": "SWE",
+      "name": "Gabriel Fortier",
+      "game": "SWE:GAME:SWE:k2nvhr60aq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6761": {
+      "league": "SWE",
+      "name": "Oliver Okuliar",
+      "game": "SWE:GAME:SWE:oi1t1zupxm",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6556": {
+      "league": "SWE",
+      "name": "Jamiro Reber",
+      "game": "SWE:GAME:SWE:oi1t1zupxm",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6517": {
+      "league": "SWE",
+      "name": "Theo Landström",
+      "game": "SWE:GAME:SWE:oi1t1zupxm",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6516": {
+      "league": "SWE",
+      "name": "Viktor Klingsell",
+      "game": "SWE:GAME:SWE:oi1t1zupxm",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6515": {
+      "league": "SWE",
+      "name": "Zeb Lindgren",
+      "game": "SWE:GAME:SWE:oi1t1zupxm",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6617": {
+      "league": "SWE",
+      "name": "Oscar Davidsson",
+      "game": "SWE:GAME:SWE:oi1t1zupxm",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34361236": {
+      "league": "FIN",
+      "name": "Rasmus Toivainen",
+      "game": "FIN:GAME:FIN:2026:85",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60954938": {
+      "league": "FIN",
+      "name": "Ludvig Claesson",
+      "game": "FIN:GAME:FIN:2026:85",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33600781": {
+      "league": "FIN",
+      "name": "Tuomo Saavola",
+      "game": "FIN:GAME:FIN:2026:85",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60658804": {
+      "league": "FIN",
+      "name": "Simon Hjalmarsson",
+      "game": "FIN:GAME:FIN:2026:85",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:33598673": {
+      "league": "FIN",
+      "name": "Venni Tolppola",
+      "game": "FIN:GAME:FIN:2026:85",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40206555": {
+      "league": "FIN",
+      "name": "Tuomas Suoniemi",
+      "game": "FIN:GAME:FIN:2026:85",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32640153": {
+      "league": "FIN",
+      "name": "Jimi Suomi",
+      "game": "FIN:GAME:FIN:2026:461",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40032755": {
+      "league": "FIN",
+      "name": "Eemil Koponen",
+      "game": "FIN:GAME:FIN:2026:461",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40372193": {
+      "league": "FIN",
+      "name": "Veeti Rantula",
+      "game": "FIN:GAME:FIN:2026:461",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34416013": {
+      "league": "FIN",
+      "name": "Joona Mutka",
+      "game": "FIN:GAME:FIN:2026:461",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:40198943": {
+      "league": "FIN",
+      "name": "Paavo Lepistö",
+      "game": "FIN:GAME:FIN:2026:461",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4839": {
+      "league": "SWE",
+      "name": "Ty Rattie",
+      "game": "SWE:GAME:SWE:hi2d06dfgq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:4210": {
+      "league": "SWE",
+      "name": "Mattias Göransson",
+      "game": "SWE:GAME:SWE:hi2d06dfgq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6588": {
+      "league": "SWE",
+      "name": "Marwin Jarbsjö",
+      "game": "SWE:GAME:SWE:hi2d06dfgq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6684": {
+      "league": "SWE",
+      "name": "Love Gath",
+      "game": "SWE:GAME:SWE:hi2d06dfgq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6799": {
+      "league": "SWE",
+      "name": "Melvin Nilsson",
+      "game": "SWE:GAME:SWE:hi2d06dfgq",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6742": {
+      "league": "SWE",
+      "name": "Kasper Kotkansalo",
+      "game": "SWE:GAME:SWE:knmrdodlan",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6803": {
+      "league": "SWE",
+      "name": "David Thomasson",
+      "game": "SWE:GAME:SWE:knmrdodlan",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6008": {
+      "league": "SWE",
+      "name": "Freddie Larsson",
+      "game": "SWE:GAME:SWE:knmrdodlan",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3976": {
+      "league": "SWE",
+      "name": "Joseph Berger",
+      "game": "SWE:GAME:SWE:knmrdodlan",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3626": {
+      "league": "SWE",
+      "name": "Maximilian Eisenmenger",
+      "game": "SWE:GAME:SWE:knmrdodlan",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:21924709": {
+      "league": "FIN",
+      "name": "Jere Karjalainen",
+      "game": "FIN:GAME:FIN:2026:136",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32634347": {
+      "league": "FIN",
+      "name": "Joona Lehmus",
+      "game": "FIN:GAME:FIN:2026:136",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:29837610": {
+      "league": "FIN",
+      "name": "Teemu Väyrynen",
+      "game": "FIN:GAME:FIN:2026:136",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:34566808": {
+      "league": "FIN",
+      "name": "Valtteri Piironen",
+      "game": "FIN:GAME:FIN:2026:136",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:32108624": {
+      "league": "FIN",
+      "name": "Matias Rajaniemi",
+      "game": "FIN:GAME:FIN:2026:136",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6450": {
+      "league": "SWE",
+      "name": "Otto Koivula",
+      "game": "SWE:GAME:SWE:ohx2e9aofl",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2970": {
+      "league": "SWE",
+      "name": "Manuel Ågren",
+      "game": "SWE:GAME:SWE:ohx2e9aofl",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6285": {
+      "league": "SWE",
+      "name": "Lucas Pettersson",
+      "game": "SWE:GAME:SWE:ohx2e9aofl",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6641": {
+      "league": "SWE",
+      "name": "Michal Svrcek",
+      "game": "SWE:GAME:SWE:ohx2e9aofl",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:6522": {
+      "league": "SWE",
+      "name": "Aron Dahlqvist",
+      "game": "SWE:GAME:SWE:ohx2e9aofl",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30682391": {
+      "league": "FIN",
+      "name": "Linus Nyman",
+      "game": "FIN:GAME:FIN:2026:451",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60911968": {
+      "league": "FIN",
+      "name": "Jonathan Andersson",
+      "game": "FIN:GAME:FIN:2026:451",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60715086": {
+      "league": "FIN",
+      "name": "Filip Westerlund",
+      "game": "FIN:GAME:FIN:2026:451",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:61009181": {
+      "league": "FIN",
+      "name": "August Tornberg",
+      "game": "FIN:GAME:FIN:2026:451",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:60953550": {
+      "league": "FIN",
+      "name": "Linus Nässen",
+      "game": "FIN:GAME:FIN:2026:450",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:30049633": {
+      "league": "FIN",
+      "name": "Kalle Myllymaa",
+      "game": "FIN:GAME:FIN:2026:450",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:23097498": {
+      "league": "FIN",
+      "name": "Miro Ruokonen",
+      "game": "FIN:GAME:FIN:2026:450",
+      "source": "official_match_roster"
+    },
+    "FIN:PLAYER:FIN:22770842": {
+      "league": "FIN",
+      "name": "Joonas Nättinen",
+      "game": "FIN:GAME:FIN:2026:450",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5581": {
+      "league": "SWE",
+      "name": "Niklas Nilsson",
+      "game": "SWE:GAME:SWE:z9ioklxtgh",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:3506": {
+      "league": "SWE",
+      "name": "Kalle Miketinac",
+      "game": "SWE:GAME:SWE:z9ioklxtgh",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:5874": {
+      "league": "SWE",
+      "name": "Svante Sjödin",
+      "game": "SWE:GAME:SWE:z9ioklxtgh",
+      "source": "official_match_roster"
+    },
+    "SWE:PLAYER:SWE:2348": {
+      "league": "SWE",
+      "name": "Michael Lindqvist",
+      "game": "SWE:GAME:SWE:z9ioklxtgh",
+      "source": "official_match_roster"
+    }
+  }
+}
